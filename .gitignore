@@ -1,0 +1,17 @@
+# Курсовой проект: исключаем большие/локальные данные
+
+# Датасеты
+MoNuSegTrain/
+MoNuSegTestData/
+.kagglehub/
+MoNuSegTrain.zip
+
+# Локальные веса и артефакты обучения
+*.pt
+*.pth
+
+# Jupyter и системные файлы
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
